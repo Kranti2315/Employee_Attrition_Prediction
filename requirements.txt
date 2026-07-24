@@ -1,9 +1,9 @@
 streamlit
 pandas
 numpy
-scikit-learn
 matplotlib
+seaborn
 plotly
-joblib
-pickle-mixin
+scikit-learn==1.7.2
 xgboost
+joblib
